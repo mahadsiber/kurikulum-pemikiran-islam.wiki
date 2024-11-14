@@ -9,9 +9,9 @@
 | 1  | Modul 1: Fondasi Pemikiran Islam | [[Unit 1.1: Pengantar dan Konsep Dasar]] |
 | 2  | Modul 1: Fondasi Pemikiran Islam | [[Unit 1.2: Metakognisi dalam Tradisi Islam]] |
 | 3  | Modul 1: Fondasi Pemikiran Islam | [[Unit 1.2: Metakognisi dalam Tradisi Islam]] |
-| 4  | Modul 1: Fondasi Pemikiran Islam | Unit 1.3: Berpikir Sistematis dalam Fiqh dan Ushul Fiqh |
-| 5  | Modul 1: Fondasi Pemikiran Islam | Unit 1.3: Berpikir Sistematis dalam Fiqh dan Ushul Fiqh |
-| 6  | Modul 2: Metodologi Pemikiran Islam | Unit 2.1: Pengantar Metodologi Pemikiran Islam |
+| 4  | Modul 1: Fondasi Pemikiran Islam | [[Unit 1.3: Berpikir Sistematis dalam Fiqh dan Ushul Fiqh]] |
+| 5  | Modul 1: Fondasi Pemikiran Islam | [[Unit 1.3: Berpikir Sistematis dalam Fiqh dan Ushul Fiqh]] |
+| 6  | Modul 2: Metodologi Pemikiran Islam | [[Unit 2.1: Pengantar Metodologi Pemikiran Islam]] |
 | 7  | Modul 2: Metodologi Pemikiran Islam | Unit 2.2: Analisis Teks (Tahlil an-Nushush) |
 | 8  | Modul 2: Metodologi Pemikiran Islam | Unit 2.2: Analisis Teks (Tahlil an-Nushush) |
 | 9  | Modul 2: Metodologi Pemikiran Islam | Unit 2.3: Pengenalan Pola dalam Syariah |
