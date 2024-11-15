@@ -12,6 +12,23 @@ Az-Zumar ayat 9 lebih jauh menggarisbawahi perbedaan antara orang yang berilmu d
 
 ## Tingkatan Berpikir dalam Tradisi Islam
 
+```mermaid
+graph LR
+    A[[Tafakkur]]:::basic --> B((Tadabbur)):::deep
+    B --> C{Tafaqquh}:::decision
+    C --> D[[Ta'ammul]]:::highest
+
+    classDef basic fill:#ffcccc,stroke:#ff9999,stroke-width:2px;
+    classDef deep fill:#ccffcc,stroke:#66cc66,stroke-width:2px;
+    classDef decision fill:#ffcc99,stroke:#ff9933,stroke-width:2px;
+    classDef highest fill:#ccccff,stroke:#6666cc,stroke-width:2px;
+
+    linkStyle 0 stroke:#ff6666,stroke-width:2px,stroke-dasharray:5,5;
+    linkStyle 1 stroke:#66cc66,stroke-width:2px;
+    linkStyle 2 stroke:#6666cc,stroke-width:3px,stroke-dasharray:2,2;
+
+```
+
 Tradisi intelektual Islam mengidentifikasi beberapa tingkatan berpikir yang berbeda, masing-masing dengan karakteristik dan tujuan spesifik:
 
 ### 1. Tafakkur (Refleksi)
