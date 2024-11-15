@@ -168,4 +168,10 @@ Pengembangan media dakwah berbasis teknologi ini perlu memperhatikan aspek keama
 
 ## Kesimpulan
 
-Kreativitas merupakan potensi berharga yang dianugerahkan Allah SWT kepada manusia. Dalam konteks Islam, pengembangan kreativitas perlu diarahkan untuk tujuan-tujuan yang selaras dengan syariah dan membawa kemaslahatan bagi umat. Berbagai teknik kreativitas modern dapat diadaptasi dalam kerangka Islam, sementara konsep-konsep Islam j
+Kreativitas merupakan potensi berharga yang dianugerahkan Allah SWT kepada manusia. Dalam konteks Islam, pengembangan kreativitas perlu diarahkan untuk tujuan-tujuan yang selaras dengan syariah dan membawa kemaslahatan bagi umat. Berbagai teknik kreativitas modern dapat diadaptasi dalam kerangka Islam, sementara konsep-konsep Islam juga dapat menjadi sumber inspirasi untuk menghasilkan ide-ide kreatif.
+
+Melalui adaptasi teknik kreativitas modern, pengembangan metode generasi ide berbasis syariah, serta evaluasi dan seleksi ide sesuai prinsip Islam, kita dapat menghasilkan inovasi-inovasi yang bermanfaat dalam berbagai bidang kehidupan. Implementasi ide-ide kreatif ini dalam dakwah dan pendidikan Islam diharapkan dapat meningkatkan efektivitas penyampaian ajaran Islam kepada masyarakat luas.
+
+Penting untuk diingat bahwa kreativitas dalam Islam bukanlah tujuan akhir, melainkan sarana untuk mencapai ridha Allah SWT dan mewujudkan kemaslahatan umat. Oleh karena itu, setiap muslim hendaknya terus mengasah kreativitasnya sambil tetap berpegang teguh pada prinsip-prinsip syariah dan akhlak mulia.
+
+Semoga dengan pengembangan kreativitas yang selaras dengan nilai-nilai Islam, umat Muslim dapat memberikan kontribusi positif bagi kemajuan peradaban dan menjadi rahmatan lil 'alamin (rahmat bagi seluruh alam).
