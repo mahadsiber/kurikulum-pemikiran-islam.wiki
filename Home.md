@@ -14,38 +14,38 @@
 | 6  | Modul 2: Metodologi Pemikiran Islam | [[Unit 2.1: Pengantar Metodologi Pemikiran Islam]] |
 | 7  | Modul 2: Metodologi Pemikiran Islam | [[Unit 2.2: Analisis Teks (Tahlil an-Nushush)]] |
 | 8  | Modul 2: Metodologi Pemikiran Islam | [[Unit 2.2: Analisis Teks (Tahlil an-Nushush)]] |
-| 9  | Modul 2: Metodologi Pemikiran Islam | Unit 2.3: Pengenalan Pola dalam Syariah |
-| 10 | Modul 2: Metodologi Pemikiran Islam | Unit 2.4: Abstraksi dalam Pemikiran Islam |
-| 11 | Modul 2: Metodologi Pemikiran Islam | Unit 2.5: Logika Islam (Mantiq) |
-| 12 | Modul 2: Metodologi Pemikiran Islam | Unit 2.5: Logika Islam (Mantiq) |
-| 13 | Modul 3: Pemikiran Kritis dalam Islam | Unit 3.1: Dasar Pemikiran Kritis Islami |
-| 14 | Modul 3: Pemikiran Kritis dalam Islam | Unit 3.1: Dasar Pemikiran Kritis Islami |
-| 15 | Modul 3: Pemikiran Kritis dalam Islam | Unit 3.2: Analisis Argumen dalam Konteks Islam |
-| 16 | Modul 3: Pemikiran Kritis dalam Islam | Unit 3.2: Analisis Argumen dalam Konteks Islam |
-| 17 | Modul 3: Pemikiran Kritis dalam Islam | Unit 3.3: Evaluasi Sumber dalam Tradisi Islam |
-| 18 | Modul 3: Pemikiran Kritis dalam Islam | Unit 3.3: Evaluasi Sumber dalam Tradisi Islam |
-| 19 | Modul 3: Pemikiran Kritis dalam Islam | Unit 3.4: Pengambilan Keputusan dalam Fiqh |
-| 20 | Modul 3: Pemikiran Kritis dalam Islam | Unit 3.4: Pengambilan Keputusan dalam Fiqh |
-| 21 | Modul 4: Pemikiran Kreatif dalam Islam | Unit 4.1: Dasar Kreativitas Islami |
-| 22 | Modul 4: Pemikiran Kreatif dalam Islam | Unit 4.1: Dasar Kreativitas Islami |
-| 23 | Modul 4: Pemikiran Kreatif dalam Islam | Unit 4.2: Teknik Kreativitas dalam Konteks Islam |
-| 24 | Modul 4: Pemikiran Kreatif dalam Islam | Unit 4.2: Teknik Kreativitas dalam Konteks Islam |
-| 25 | Modul 4: Pemikiran Kreatif dalam Islam | Unit 4.3: Design Thinking untuk Solusi Islami |
-| 26 | Modul 4: Pemikiran Kreatif dalam Islam | Unit 4.3: Design Thinking untuk Solusi Islami |
-| 27 | Modul 4: Pemikiran Kreatif dalam Islam | Unit 4.3: Design Thinking untuk Solusi Islami |
-| 28 | Modul 5: Pemikiran Integratif dalam Islam | Unit 5.1: Sintesis Pemikiran Islam |
-| 29 | Modul 5: Pemikiran Integratif dalam Islam | Unit 5.1: Sintesis Pemikiran Islam |
-| 30 | Modul 5: Pemikiran Integratif dalam Islam | Unit 5.2: Collaborative Thinking dalam Tradisi Islam |
-| 31 | Modul 5: Pemikiran Integratif dalam Islam | Unit 5.2: Collaborative Thinking dalam Tradisi Islam |
-| 32 | Modul 5: Pemikiran Integratif dalam Islam | Unit 5.3: Innovative Thinking untuk Kemajuan Umat |
-| 33 | Modul 5: Pemikiran Integratif dalam Islam | Unit 5.3: Innovative Thinking untuk Kemajuan Umat |
-| 34 | Modul 6: Aplikasi dan Proyek Pemikiran Islam | Unit 6.1: Aplikasi Riil Pemikiran Islam |
-| 35 | Modul 6: Aplikasi dan Proyek Pemikiran Islam | Unit 6.1: Aplikasi Riil Pemikiran Islam |
-| 36 | Modul 6: Aplikasi dan Proyek Pemikiran Islam | Unit 6.1: Aplikasi Riil Pemikiran Islam |
-| 37 | Modul 6: Aplikasi dan Proyek Pemikiran Islam | Unit 6.2: Proyek Akhir |
-| 38 | Modul 6: Aplikasi dan Proyek Pemikiran Islam | Unit 6.2: Proyek Akhir |
-| 39 | Modul 6: Aplikasi dan Proyek Pemikiran Islam | Unit 6.2: Proyek Akhir |
-| 40 | Modul 6: Aplikasi dan Proyek Pemikiran Islam | Unit 6.2: Proyek Akhir |
+| 9  | Modul 2: Metodologi Pemikiran Islam | [[Unit 2.3: Pengenalan Pola dalam Syariah |
+| 10 | Modul 2: Metodologi Pemikiran Islam | [[Unit 2.4: Abstraksi dalam Pemikiran Islam |
+| 11 | Modul 2: Metodologi Pemikiran Islam | [[Unit 2.5: Logika Islam (Mantiq) |
+| 12 | Modul 2: Metodologi Pemikiran Islam | [[Unit 2.5: Logika Islam (Mantiq) |
+| 13 | Modul 3: Pemikiran Kritis dalam Islam | [[Unit 3.1: Dasar Pemikiran Kritis Islami]] |
+| 14 | Modul 3: Pemikiran Kritis dalam Islam | [[Unit 3.1: Dasar Pemikiran Kritis Islami]] |
+| 15 | Modul 3: Pemikiran Kritis dalam Islam | [[Unit 3.2: Analisis Argumen dalam Konteks Islam]] |
+| 16 | Modul 3: Pemikiran Kritis dalam Islam | [[Unit 3.2: Analisis Argumen dalam Konteks Islam]] |
+| 17 | Modul 3: Pemikiran Kritis dalam Islam | [[Unit 3.3: Evaluasi Sumber dalam Tradisi Islam]] |
+| 18 | Modul 3: Pemikiran Kritis dalam Islam | [[Unit 3.3: Evaluasi Sumber dalam Tradisi Islam]] |
+| 19 | Modul 3: Pemikiran Kritis dalam Islam | [[Unit 3.4: Pengambilan Keputusan dalam Fiqh]] |
+| 20 | Modul 3: Pemikiran Kritis dalam Islam | [[Unit 3.4: Pengambilan Keputusan dalam Fiqh]] |
+| 21 | Modul 4: Pemikiran Kreatif dalam Islam | [[Unit 4.1: Dasar Kreativitas Islami]] |
+| 22 | Modul 4: Pemikiran Kreatif dalam Islam | [[Unit 4.1: Dasar Kreativitas Islami]] |
+| 23 | Modul 4: Pemikiran Kreatif dalam Islam | [[Unit 4.2: Teknik Kreativitas dalam Konteks Islam]] |
+| 24 | Modul 4: Pemikiran Kreatif dalam Islam | [[Unit 4.2: Teknik Kreativitas dalam Konteks Islam]] |
+| 25 | Modul 4: Pemikiran Kreatif dalam Islam | [[Unit 4.3: Design Thinking untuk Solusi Islami]] |
+| 26 | Modul 4: Pemikiran Kreatif dalam Islam | [[Unit 4.3: Design Thinking untuk Solusi Islami]] |
+| 27 | Modul 4: Pemikiran Kreatif dalam Islam | [[Unit 4.3: Design Thinking untuk Solusi Islami]] |
+| 28 | Modul 5: Pemikiran Integratif dalam Islam | [[Unit 5.1: Sintesis Pemikiran Islam]] |
+| 29 | Modul 5: Pemikiran Integratif dalam Islam | [[Unit 5.1: Sintesis Pemikiran Islam]] |
+| 30 | Modul 5: Pemikiran Integratif dalam Islam | [[Unit 5.2: Collaborative Thinking dalam Tradisi Islam]] |
+| 31 | Modul 5: Pemikiran Integratif dalam Islam | [[Unit 5.2: Collaborative Thinking dalam Tradisi Islam]] |
+| 32 | Modul 5: Pemikiran Integratif dalam Islam | [[Unit 5.3: Innovative Thinking untuk Kemajuan Umat]] |
+| 33 | Modul 5: Pemikiran Integratif dalam Islam | [[Unit 5.3: Innovative Thinking untuk Kemajuan Umat]] |
+| 34 | Modul 6: Aplikasi dan Proyek Pemikiran Islam | [[Unit 6.1: Aplikasi Riil Pemikiran Islam]] |
+| 35 | Modul 6: Aplikasi dan Proyek Pemikiran Islam | [[Unit 6.1: Aplikasi Riil Pemikiran Islam]] |
+| 36 | Modul 6: Aplikasi dan Proyek Pemikiran Islam | [[Unit 6.1: Aplikasi Riil Pemikiran Islam]] |
+| 37 | Modul 6: Aplikasi dan Proyek Pemikiran Islam | [[Unit 6.2: Proyek Akhir]] |
+| 38 | Modul 6: Aplikasi dan Proyek Pemikiran Islam | [[Unit 6.2: Proyek Akhir]] |
+| 39 | Modul 6: Aplikasi dan Proyek Pemikiran Islam | [[Unit 6.2: Proyek Akhir]] |
+| 40 | Modul 6: Aplikasi dan Proyek Pemikiran Islam | [[Unit 6.2: Proyek Akhir]] |
 
 ---
 
