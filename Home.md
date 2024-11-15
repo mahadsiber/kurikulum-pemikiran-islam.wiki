@@ -12,8 +12,8 @@
 | 4  | Modul 1: Fondasi Pemikiran Islam | [[Unit 1.3: Berpikir Sistematis dalam Fiqh dan Ushul Fiqh]] |
 | 5  | Modul 1: Fondasi Pemikiran Islam | [[Unit 1.3: Berpikir Sistematis dalam Fiqh dan Ushul Fiqh]] |
 | 6  | Modul 2: Metodologi Pemikiran Islam | [[Unit 2.1: Pengantar Metodologi Pemikiran Islam]] |
-| 7  | Modul 2: Metodologi Pemikiran Islam | Unit 2.2: Analisis Teks (Tahlil an-Nushush) |
-| 8  | Modul 2: Metodologi Pemikiran Islam | Unit 2.2: Analisis Teks (Tahlil an-Nushush) |
+| 7  | Modul 2: Metodologi Pemikiran Islam | [[Unit 2.2: Analisis Teks (Tahlil an-Nushush)]] |
+| 8  | Modul 2: Metodologi Pemikiran Islam | [[Unit 2.2: Analisis Teks (Tahlil an-Nushush)]] |
 | 9  | Modul 2: Metodologi Pemikiran Islam | Unit 2.3: Pengenalan Pola dalam Syariah |
 | 10 | Modul 2: Metodologi Pemikiran Islam | Unit 2.4: Abstraksi dalam Pemikiran Islam |
 | 11 | Modul 2: Metodologi Pemikiran Islam | Unit 2.5: Logika Islam (Mantiq) |
