@@ -14,10 +14,10 @@
 | 6  | Modul 2: Metodologi Pemikiran Islam | [[Unit 2.1: Pengantar Metodologi Pemikiran Islam]] |
 | 7  | Modul 2: Metodologi Pemikiran Islam | [[Unit 2.2: Analisis Teks (Tahlil an-Nushush)]] |
 | 8  | Modul 2: Metodologi Pemikiran Islam | [[Unit 2.2: Analisis Teks (Tahlil an-Nushush)]] |
-| 9  | Modul 2: Metodologi Pemikiran Islam | [[Unit 2.3: Pengenalan Pola dalam Syariah |
-| 10 | Modul 2: Metodologi Pemikiran Islam | [[Unit 2.4: Abstraksi dalam Pemikiran Islam |
-| 11 | Modul 2: Metodologi Pemikiran Islam | [[Unit 2.5: Logika Islam (Mantiq) |
-| 12 | Modul 2: Metodologi Pemikiran Islam | [[Unit 2.5: Logika Islam (Mantiq) |
+| 9  | Modul 2: Metodologi Pemikiran Islam | [[Unit 2.3: Pengenalan Pola dalam Syariah]] |
+| 10 | Modul 2: Metodologi Pemikiran Islam | [[Unit 2.4: Abstraksi dalam Pemikiran Islam]] |
+| 11 | Modul 2: Metodologi Pemikiran Islam | [[Unit 2.5: Logika Islam (Mantiq)]] |
+| 12 | Modul 2: Metodologi Pemikiran Islam | [[Unit 2.5: Logika Islam (Mantiq)]] |
 | 13 | Modul 3: Pemikiran Kritis dalam Islam | [[Unit 3.1: Dasar Pemikiran Kritis Islami]] |
 | 14 | Modul 3: Pemikiran Kritis dalam Islam | [[Unit 3.1: Dasar Pemikiran Kritis Islami]] |
 | 15 | Modul 3: Pemikiran Kritis dalam Islam | [[Unit 3.2: Analisis Argumen dalam Konteks Islam]] |
